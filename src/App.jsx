@@ -4,6 +4,8 @@ import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-d
 import Login from "./pages/Login";
 import ClientDashboard from "./pages/ClientDashboard";
 import ProviderDashboard from "./pages/ProviderDashboard";
+import ListService from "./pages/ListService"; // Import new page
+import Wallet from "./pages/Wallet";
 
 function App() {
   const [user, setUser] = useState(null);
@@ -44,6 +46,26 @@ function App() {
               : <Navigate to="/" />
           }
         />
+
+        {/* LIST SERVICE PAGE */}
+        <Route
+          path="/list-service"
+          element={
+            user?.role === "provider"
+              ? <ListService user={user} />
+              : <Navigate to="/" />
+          }
+        />
+        {/* WALLET PAGE */}
+        <Route
+          path="/wallet"
+          element={
+          user?.role === "provider"
+          ? <Wallet />
+          : <Navigate to="/" />
+  }
+/>
+
       </Routes>
     </Router>
   );

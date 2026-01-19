@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useNavigate } from "react-router-dom";
 import Navbar from "../components/Navbar";
 import providerStats from "../data/providerStats.json";
 import {
@@ -16,6 +17,8 @@ export default function ProviderDashboard({ setUser }) {
   const [showDaily, setShowDaily] = useState(false);
   const [showTasks, setShowTasks] = useState(false);
 
+  const navigate = useNavigate();
+
   useEffect(() => {
     setStats(providerStats);
   }, []);
@@ -23,13 +26,13 @@ export default function ProviderDashboard({ setUser }) {
   const handleLogout = () => {
     localStorage.removeItem("user");
     setUser(null);
+    navigate("/");
   };
 
   if (!stats) return <div>Loading...</div>;
 
-  // ✅ SAFE access to dailyStats (only from first service)
-  const dailyStats =
-    stats.servicesPosted?.[0]?.dailyStats ?? [];
+  // Safe access
+  const dailyStats = stats.servicesPosted?.[0]?.dailyStats ?? [];
 
   const totalEarnings = dailyStats.reduce(
     (sum, d) => sum + d.earnings,
@@ -55,33 +58,36 @@ export default function ProviderDashboard({ setUser }) {
         <p><strong>Name:</strong> {stats.name}</p>
 
         {/* ================= STATS CARDS ================= */}
-      <div style={{
-  display: "grid",
-  gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))",
-  gap: "20px",
-  marginTop: "20px"
-}}>
-  <div className="card">
-    <div className="card-header bg-green">Total Earnings</div>
-    💰 {totalEarnings} ETH
-  </div>
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))",
+            gap: "20px",
+            marginTop: "20px"
+          }}
+        >
+          <div className="card">
+            <div className="card-header bg-green">Total Earnings</div>
+            💰 {totalEarnings} ETH
+          </div>
 
-  <div className="card">
-    <div className="card-header bg-blue">Completed Jobs</div>
-    ✅ {completed}
-  </div>
+          <div className="card">
+            <div className="card-header bg-blue">Completed Jobs</div>
+            ✅ {completed}
+          </div>
 
-  <div className="card">
-    <div className="card-header bg-orange">Pending Jobs</div>
-    ⏳ {pending}
-  </div>
+          <div className="card">
+            <div className="card-header bg-orange">Pending Jobs</div>
+            ⏳ {pending}
+          </div>
 
-  <div className="card">
-    <div className="card-header bg-purple">Active Days</div>
-    📅 {dailyStats.length}
-  </div>
-</div>
+          <div className="card">
+            <div className="card-header bg-purple">Active Days</div>
+            📅 {dailyStats.length}
+          </div>
 
+          
+        </div>
 
         {/* ================= CHART ================= */}
         <div style={{ marginTop: "40px" }}>

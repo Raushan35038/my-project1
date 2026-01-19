@@ -1,6 +1,9 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 
 export default function Navbar({ role, onLogout }) {
+  const navigate = useNavigate();
+
   return (
     <nav
       style={{
@@ -20,6 +23,7 @@ export default function Navbar({ role, onLogout }) {
       </div>
 
       <div style={{ display: "flex", alignItems: "center", gap: "20px" }}>
+        {/* CLIENT */}
         {role === "client" && (
           <button
             style={{
@@ -37,19 +41,43 @@ export default function Navbar({ role, onLogout }) {
           </button>
         )}
 
+        {/* PROVIDER */}
         {role === "provider" && (
-          <div
-            style={{
-              padding: "8px 12px",
-              borderRadius: "5px",
-              backgroundColor: "#ffc107",
-              fontWeight: "bold",
-            }}
-          >
-            💰 Wallet ₹0
-          </div>
+          <>
+            {/* ✅ WALLET BUTTON (CLICKABLE) */}
+            <div
+              onClick={() => navigate("/wallet")}
+              style={{
+                padding: "8px 12px",
+                borderRadius: "5px",
+                backgroundColor: "#ffc107",
+                fontWeight: "bold",
+                cursor: "pointer",
+              }}
+              title="Open Wallet"
+            >
+              💰 Wallet ₹0
+            </div>
+
+            {/* ✅ LIST SERVICE */}
+            <button
+              onClick={() => navigate("/list-service")}
+              style={{
+                padding: "8px 12px",
+                borderRadius: "5px",
+                backgroundColor: "#28a745",
+                border: "none",
+                color: "white",
+                fontWeight: "bold",
+                cursor: "pointer",
+              }}
+            >
+              ➕ List Service
+            </button>
+          </>
         )}
 
+        {/* LOGOUT */}
         <button
           onClick={onLogout}
           style={{
