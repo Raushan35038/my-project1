@@ -1,0 +1,30 @@
+/* ===== LIGHT CARD BASE ===== */
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+  border: 1px solid #eaeaea;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* ===== COLORED HEADER ===== */
+.card-header {
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 12px;
+  color: #fff;
+}
+
+/* ===== HEADER COLORS ===== */
+.bg-blue { background: #e7f1ff; color: #0d6efd; }
+.bg-green { background: #e8f7ef; color: #198754; }
+.bg-orange { background: #fff4e5; color: #fd7e14; }
+.bg-purple { background: #f3e8ff; color: #6f42c1; }
+.bg-red { background: #fdecea; color: #dc3545; }

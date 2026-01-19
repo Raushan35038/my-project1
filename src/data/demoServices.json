@@ -1,0 +1,415 @@
+[
+  {
+    "title": "Responsive Business Website",
+    "category": "Web Development",
+    "description": "Build a fully responsive business website using modern web technologies.",
+    "skills": "React, HTML, CSS, JavaScript",
+    "price": 0.5,
+    "delivery": 7,
+    "status": "Available"
+  },
+  {
+    "title": "Portfolio Website",
+    "category": "Web Development",
+    "description": "Create a personal portfolio website to showcase projects and skills.",
+    "skills": "HTML, CSS, JS",
+    "price": 0.3,
+    "delivery": 5,
+    "status": "Available"
+  },
+  {
+    "title": "E-commerce Store",
+    "category": "Web Development",
+    "description": "Develop an online store with shopping cart and payment integration.",
+    "skills": "React, Node.js, Firebase",
+    "price": 1.0,
+    "delivery": 10,
+    "status": "Available"
+  },
+  {
+    "title": "Landing Page Design",
+    "category": "Web Development",
+    "description": "Design and code a high-converting landing page for a product or service.",
+    "skills": "HTML, CSS, JS",
+    "price": 0.4,
+    "delivery": 4,
+    "status": "Available"
+  },
+  {
+    "title": "Blog Website",
+    "category": "Web Development",
+    "description": "Create a CMS-based blog website with multiple post categories.",
+    "skills": "WordPress, HTML, CSS",
+    "price": 0.3,
+    "delivery": 6,
+    "status": "Available"
+  },
+
+  {
+    "title": "iOS Mobile App",
+    "category": "Mobile App Development",
+    "description": "Build a simple iOS app using Swift with basic features.",
+    "skills": "Swift, Xcode",
+    "price": 1.2,
+    "delivery": 12,
+    "status": "Available"
+  },
+  {
+    "title": "Android App",
+    "category": "Mobile App Development",
+    "description": "Develop an Android app with Firebase backend and authentication.",
+    "skills": "Kotlin, Android Studio, Firebase",
+    "price": 1.0,
+    "delivery": 10,
+    "status": "Available"
+  },
+  {
+    "title": "Todo App",
+    "category": "Mobile App Development",
+    "description": "Create a simple task management app with notifications.",
+    "skills": "Flutter, Dart",
+    "price": 0.6,
+    "delivery": 7,
+    "status": "Available"
+  },
+  {
+    "title": "Fitness Tracker App",
+    "category": "Mobile App Development",
+    "description": "Build a fitness tracking app with daily goals and progress charts.",
+    "skills": "React Native, Firebase",
+    "price": 1.2,
+    "delivery": 14,
+    "status": "Available"
+  },
+  {
+    "title": "Recipe App",
+    "category": "Mobile App Development",
+    "description": "A mobile app showing recipes, ingredients, and cooking instructions.",
+    "skills": "Flutter, Firebase",
+    "price": 0.7,
+    "delivery": 8,
+    "status": "Available"
+  },
+
+  {
+    "title": "Logo Design",
+    "category": "Graphic Design",
+    "description": "Design a unique and creative logo for your brand or business.",
+    "skills": "Adobe Illustrator, Photoshop",
+    "price": 0.3,
+    "delivery": 3,
+    "status": "Available"
+  },
+  {
+    "title": "Business Card Design",
+    "category": "Graphic Design",
+    "description": "Create professional business cards for corporate or personal use.",
+    "skills": "Photoshop, Illustrator",
+    "price": 0.2,
+    "delivery": 2,
+    "status": "Available"
+  },
+  {
+    "title": "Flyer Design",
+    "category": "Graphic Design",
+    "description": "Design marketing flyers for events, promotions, or businesses.",
+    "skills": "Illustrator, Photoshop",
+    "price": 0.25,
+    "delivery": 3,
+    "status": "Available"
+  },
+  {
+    "title": "Social Media Banner",
+    "category": "Graphic Design",
+    "description": "Create eye-catching banners for Facebook, Instagram, or LinkedIn.",
+    "skills": "Photoshop, Canva",
+    "price": 0.15,
+    "delivery": 1,
+    "status": "Available"
+  },
+  {
+    "title": "Presentation Design",
+    "category": "Graphic Design",
+    "description": "Design professional PowerPoint or Google Slides presentations.",
+    "skills": "PowerPoint, Canva",
+    "price": 0.35,
+    "delivery": 4,
+    "status": "Available"
+  },
+
+  {
+    "title": "SEO Optimization",
+    "category": "Digital Marketing",
+    "description": "Improve website ranking with on-page and off-page SEO techniques.",
+    "skills": "SEO, Google Analytics, Keyword Research",
+    "price": 0.4,
+    "delivery": 5,
+    "status": "Available"
+  },
+  {
+    "title": "Social Media Management",
+    "category": "Digital Marketing",
+    "description": "Manage social media accounts and schedule posts to grow engagement.",
+    "skills": "Facebook, Instagram, Hootsuite",
+    "price": 0.5,
+    "delivery": 7,
+    "status": "Available"
+  },
+  {
+    "title": "Email Marketing Campaign",
+    "category": "Digital Marketing",
+    "description": "Design and send email campaigns to increase customer retention.",
+    "skills": "Mailchimp, Email Design",
+    "price": 0.3,
+    "delivery": 4,
+    "status": "Available"
+  },
+  {
+    "title": "PPC Advertising",
+    "category": "Digital Marketing",
+    "description": "Setup and manage Google Ads campaigns for targeted traffic.",
+    "skills": "Google Ads, SEM",
+    "price": 0.6,
+    "delivery": 6,
+    "status": "Available"
+  },
+  {
+    "title": "Content Marketing Strategy",
+    "category": "Digital Marketing",
+    "description": "Plan and create content strategy to boost online presence.",
+    "skills": "Content Writing, SEO, Strategy",
+    "price": 0.5,
+    "delivery": 5,
+    "status": "Available"
+  },
+
+  {
+    "title": "Blog Writing",
+    "category": "Content Writing",
+    "description": "Write a 1000-word SEO optimized blog post on your topic.",
+    "skills": "SEO Writing, Research, Blogging",
+    "price": 0.2,
+    "delivery": 3,
+    "status": "Available"
+  },
+  {
+    "title": "Product Description",
+    "category": "Content Writing",
+    "description": "Create compelling product descriptions for e-commerce websites.",
+    "skills": "Copywriting, SEO",
+    "price": 0.15,
+    "delivery": 2,
+    "status": "Available"
+  },
+  {
+    "title": "Press Release Writing",
+    "category": "Content Writing",
+    "description": "Write a professional press release for events or announcements.",
+    "skills": "Journalism, Copywriting",
+    "price": 0.25,
+    "delivery": 3,
+    "status": "Available"
+  },
+  {
+    "title": "Technical Writing",
+    "category": "Content Writing",
+    "description": "Produce clear and precise technical documentation or manuals.",
+    "skills": "Technical Writing, Research",
+    "price": 0.35,
+    "delivery": 5,
+    "status": "Available"
+  },
+  {
+    "title": "E-book Writing",
+    "category": "Content Writing",
+    "description": "Write a short e-book or guide on a chosen topic.",
+    "skills": "Writing, Research",
+    "price": 0.4,
+    "delivery": 7,
+    "status": "Available"
+  },
+
+  {
+    "title": "Data Entry",
+    "category": "Virtual Assistance",
+    "description": "Enter data accurately into spreadsheets or CRM systems.",
+    "skills": "Excel, Google Sheets, Attention to Detail",
+    "price": 0.1,
+    "delivery": 2,
+    "status": "Available"
+  },
+  {
+    "title": "Email Management",
+    "category": "Virtual Assistance",
+    "description": "Organize and manage emails efficiently.",
+    "skills": "Gmail, Outlook, Organization",
+    "price": 0.15,
+    "delivery": 1,
+    "status": "Available"
+  },
+  {
+    "title": "Customer Support",
+    "category": "Virtual Assistance",
+    "description": "Provide customer support via email or chat.",
+    "skills": "Communication, CRM, Support",
+    "price": 0.2,
+    "delivery": 3,
+    "status": "Available"
+  },
+  {
+    "title": "Scheduling & Calendar Management",
+    "category": "Virtual Assistance",
+    "description": "Manage calendar, schedule meetings, and appointments.",
+    "skills": "Google Calendar, Organization",
+    "price": 0.15,
+    "delivery": 1,
+    "status": "Available"
+  },
+  {
+    "title": "Internet Research",
+    "category": "Virtual Assistance",
+    "description": "Conduct online research and summarize findings.",
+    "skills": "Research, Google, Reporting",
+    "price": 0.1,
+    "delivery": 2,
+    "status": "Available"
+  },
+
+  {
+    "title": "Video Editing",
+    "category": "Video & Animation",
+    "description": "Edit videos, add transitions, and create professional clips.",
+    "skills": "Premiere Pro, Final Cut, After Effects",
+    "price": 0.5,
+    "delivery": 5,
+    "status": "Available"
+  },
+  {
+    "title": "Animated Intro",
+    "category": "Video & Animation",
+    "description": "Create a 10-15 second animated intro for videos.",
+    "skills": "After Effects, Illustrator",
+    "price": 0.3,
+    "delivery": 3,
+    "status": "Available"
+  },
+  {
+    "title": "Logo Animation",
+    "category": "Video & Animation",
+    "description": "Animate logos for video intros and outros.",
+    "skills": "After Effects, Animation",
+    "price": 0.35,
+    "delivery": 3,
+    "status": "Available"
+  },
+  {
+    "title": "YouTube Video Editing",
+    "category": "Video & Animation",
+    "description": "Edit raw footage into engaging YouTube videos.",
+    "skills": "Premiere Pro, Video Editing",
+    "price": 0.6,
+    "delivery": 5,
+    "status": "Available"
+  },
+  {
+    "title": "Whiteboard Animation",
+    "category": "Video & Animation",
+    "description": "Create whiteboard animated explainer videos.",
+    "skills": "VideoScribe, Animation",
+    "price": 0.5,
+    "delivery": 6,
+    "status": "Available"
+  },
+
+  {
+    "title": "Voice Over Recording",
+    "category": "Audio & Music",
+    "description": "Record professional voice overs for videos or ads.",
+    "skills": "Voice, Audacity, Recording",
+    "price": 0.2,
+    "delivery": 2,
+    "status": "Available"
+  },
+  {
+    "title": "Podcast Editing",
+    "category": "Audio & Music",
+    "description": "Edit podcasts with noise removal and enhancements.",
+    "skills": "Audacity, Editing, Audio",
+    "price": 0.3,
+    "delivery": 3,
+    "status": "Available"
+  },
+  {
+    "title": "Background Music Creation",
+    "category": "Audio & Music",
+    "description": "Create original background music tracks for videos.",
+    "skills": "FL Studio, Logic Pro, Music Production",
+    "price": 0.4,
+    "delivery": 5,
+    "status": "Available"
+  },
+  {
+    "title": "Audio Mixing & Mastering",
+    "category": "Audio & Music",
+    "description": "Mix and master audio tracks for professional quality.",
+    "skills": "Mixing, Mastering, Audio",
+    "price": 0.5,
+    "delivery": 6,
+    "status": "Available"
+  },
+  {
+    "title": "Jingle Composition",
+    "category": "Audio & Music",
+    "description": "Compose short jingles for commercials or ads.",
+    "skills": "Music Composition, Recording",
+    "price": 0.35,
+    "delivery": 4,
+    "status": "Available"
+  },
+
+  {
+    "title": "Translation English-Spanish",
+    "category": "Translation",
+    "description": "Translate documents or content from English to Spanish.",
+    "skills": "Translation, Spanish, English",
+    "price": 0.2,
+    "delivery": 3,
+    "status": "Available"
+  },
+  {
+    "title": "Translation English-French",
+    "category": "Translation",
+    "description": "Translate documents or content from English to French.",
+    "skills": "Translation, French, English",
+    "price": 0.2,
+    "delivery": 3,
+    "status": "Available"
+  },
+  {
+    "title": "Translation English-German",
+    "category": "Translation",
+    "description": "Translate documents or content from English to German.",
+    "skills": "Translation, German, English",
+    "price": 0.2,
+    "delivery": 3,
+    "status": "Available"
+  },
+  {
+    "title": "Translation English-Hindi",
+    "category": "Translation",
+    "description": "Translate documents or content from English to Hindi.",
+    "skills": "Translation, Hindi, English",
+    "price": 0.2,
+    "delivery": 3,
+    "status": "Available"
+  },
+  {
+    "title": "Translation English-Chinese",
+    "category": "Translation",
+    "description": "Translate documents or content from English to Chinese.",
+    "skills": "Translation, Chinese, English",
+    "price": 0.2,
+    "delivery": 3,
+    "status": "Available"
+  }
+]

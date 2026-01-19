@@ -1,0 +1,152 @@
+{
+  "providerId": "provider123",
+  "name": "John Doe",
+  "servicesPosted": [
+    {
+      "id": "svc001",
+      "title": "Responsive Business Website",
+      "category": "Web Development",
+      "price": 0.5,
+      "status": "Available",
+      "dailyStats":[
+    {"date": "2026-01-01", "completedOrders": 1, "pendingOrders": 0, "cancelledOrders": 0, "earnings": 0.5},
+    {"date": "2026-01-02", "completedOrders": 1, "pendingOrders": 0, "cancelledOrders": 0, "earnings": 0.3},
+    {"date": "2026-01-03", "completedOrders": 0, "pendingOrders": 1, "cancelledOrders": 0, "earnings": 0},
+    {"date": "2026-01-04", "completedOrders": 0, "pendingOrders": 1, "cancelledOrders": 0, "earnings": 0},
+    {"date": "2026-01-05", "completedOrders": 0, "pendingOrders": 1, "cancelledOrders": 0, "earnings": 0},
+    {"date": "2026-01-06", "completedOrders": 1, "pendingOrders": 0, "cancelledOrders": 0, "earnings": 0.4},
+    {"date": "2026-01-07", "completedOrders": 0, "pendingOrders": 1, "cancelledOrders": 0, "earnings": 0},
+    {"date": "2026-01-08", "completedOrders": 1, "pendingOrders": 0, "cancelledOrders": 0, "earnings": 0.5},
+    {"date": "2026-01-09", "completedOrders": 0, "pendingOrders": 0, "cancelledOrders": 1, "earnings": 0},
+    {"date": "2026-01-10", "completedOrders": 0, "pendingOrders": 0, "cancelledOrders": 1, "earnings": 0},
+    {"date": "2026-01-11", "completedOrders": 1, "pendingOrders": 0, "cancelledOrders": 0, "earnings": 0.4},
+    {"date": "2026-01-12", "completedOrders": 1, "pendingOrders": 0, "cancelledOrders": 0, "earnings": 0.4},
+    {"date": "2026-01-13", "completedOrders": 0, "pendingOrders": 1, "cancelledOrders": 0, "earnings": 0},
+    {"date": "2026-01-14", "completedOrders": 0, "pendingOrders": 1, "cancelledOrders": 0, "earnings": 0},
+    {"date": "2026-01-15", "completedOrders": 1, "pendingOrders": 0, "cancelledOrders": 0, "earnings": 0.5},
+    {"date": "2026-01-16", "completedOrders": 0, "pendingOrders": 1, "cancelledOrders": 0, "earnings": 0},
+    {"date": "2026-01-17", "completedOrders": 0, "pendingOrders": 0, "cancelledOrders": 1, "earnings": 0},
+    {"date": "2026-01-18", "completedOrders": 0, "pendingOrders": 1, "cancelledOrders": 0, "earnings": 0},
+    {"date": "2026-01-19", "completedOrders": 1, "pendingOrders": 0, "cancelledOrders": 0, "earnings": 0.4},
+    {"date": "2026-01-20", "completedOrders": 1, "pendingOrders": 0, "cancelledOrders": 0, "earnings": 0.4},
+    {"date": "2026-01-21", "completedOrders": 0, "pendingOrders": 1, "cancelledOrders": 0, "earnings": 0},
+    {"date": "2026-01-22", "completedOrders": 1, "pendingOrders": 0, "cancelledOrders": 0, "earnings": 0.5},
+    {"date": "2026-01-23", "completedOrders": 0, "pendingOrders": 1, "cancelledOrders": 0, "earnings": 0},
+    {"date": "2026-01-24", "completedOrders": 0, "pendingOrders": 0, "cancelledOrders": 1, "earnings": 0},
+    {"date": "2026-01-25", "completedOrders": 1, "pendingOrders": 0, "cancelledOrders": 0, "earnings": 0.4},
+    {"date": "2026-01-26", "completedOrders": 0, "pendingOrders": 1, "cancelledOrders": 0, "earnings": 0},
+    {"date": "2026-01-27", "completedOrders": 0, "pendingOrders": 0, "cancelledOrders": 1, "earnings": 0},
+    {"date": "2026-01-28", "completedOrders": 1, "pendingOrders": 0, "cancelledOrders": 0, "earnings": 0.4},
+    {"date": "2026-01-29", "completedOrders": 0, "pendingOrders": 1, "cancelledOrders": 0, "earnings": 0},
+    {"date": "2026-01-30", "completedOrders": 0, "pendingOrders": 0, "cancelledOrders": 1, "earnings": 0},
+    {"date": "2026-01-31", "completedOrders": 1, "pendingOrders": 0, "cancelledOrders": 0, "earnings": 0.5}
+  ]
+    },
+    {
+      "id": "svc002",
+      "title": "Logo Design",
+      "category": "Graphic Design",
+      "price": 0.3,
+      "status": "Available"
+    },
+    {
+      "id": "svc003",
+      "title": "SEO Optimization",
+      "category": "Digital Marketing",
+      "price": 0.4,
+      "status": "Available"
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "ord001",
+      "serviceId": "svc001",
+      "client": "Alice Smith",
+      "price": 0.5,
+      "status": "Completed",
+      "date": "2026-01-01",
+      "deliveryDays": 7
+    },
+    {
+      "orderId": "ord002",
+      "serviceId": "svc002",
+      "client": "Bob Johnson",
+      "price": 0.3,
+      "status": "Completed",
+      "date": "2026-01-02",
+      "deliveryDays": 3
+    },
+    {
+      "orderId": "ord003",
+      "serviceId": "svc003",
+      "client": "Charlie Lee",
+      "price": 0.4,
+      "status": "Pending",
+      "date": "2026-01-05",
+      "deliveryDays": 5
+    },
+    {
+      "orderId": "ord004",
+      "serviceId": "svc001",
+      "client": "Diana Prince",
+      "price": 0.5,
+      "status": "Completed",
+      "date": "2026-01-08",
+      "deliveryDays": 7
+    },
+    {
+      "orderId": "ord005",
+      "serviceId": "svc002",
+      "client": "Ethan Hunt",
+      "price": 0.3,
+      "status": "Cancelled",
+      "date": "2026-01-10",
+      "deliveryDays": 3
+    },
+    {
+      "orderId": "ord006",
+      "serviceId": "svc003",
+      "client": "Fiona Gallagher",
+      "price": 0.4,
+      "status": "Completed",
+      "date": "2026-01-12",
+      "deliveryDays": 5
+    },
+    {
+      "orderId": "ord007",
+      "serviceId": "svc001",
+      "client": "George Martin",
+      "price": 0.5,
+      "status": "Completed",
+      "date": "2026-01-15",
+      "deliveryDays": 7
+    },
+    {
+      "orderId": "ord008",
+      "serviceId": "svc002",
+      "client": "Hannah Baker",
+      "price": 0.3,
+      "status": "Pending",
+      "date": "2026-01-18",
+      "deliveryDays": 3
+    },
+    {
+      "orderId": "ord009",
+      "serviceId": "svc003",
+      "client": "Ian Malcolm",
+      "price": 0.4,
+      "status": "Completed",
+      "date": "2026-01-20",
+      "deliveryDays": 5
+    },
+    {
+      "orderId": "ord010",
+      "serviceId": "svc001",
+      "client": "Jane Doe",
+      "price": 0.5,
+      "status": "Completed",
+      "date": "2026-01-22",
+      "deliveryDays": 7
+    }
+  ]
+}
