@@ -19,7 +19,7 @@ export default function Navbar({ role, onLogout }) {
       }}
     >
       <div style={{ fontWeight: "bold", fontSize: "20px" }}>
-        Freelance Crypto
+        DECENTRA WORK
       </div>
 
       <div style={{ display: "flex", alignItems: "center", gap: "20px" }}>
@@ -56,7 +56,7 @@ export default function Navbar({ role, onLogout }) {
               }}
               title="Open Wallet"
             >
-              💰 Wallet ₹0
+              💰 Wallet $
             </div>
 
             {/* ✅ LIST SERVICE */}
